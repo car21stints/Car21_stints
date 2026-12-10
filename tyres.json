@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T02:10:32.217415+00:00",
+  "updated_at": "2026-12-10T02:11:12.551389+00:00",
   "source_file": "C:\\_lavoro\\2026\\Altro\\12h Sepang\\261213_12h_Sepang_v2.xlsm",
   "sheet_name": "Tyres web",
   "config": {
@@ -117,7 +117,7 @@
         "date": "2026-12-11",
         "start": "12:15:00",
         "end": "",
-        "tyre_set": "#24-01",
+        "tyre_set": "#07-03",
         "mounted": "",
         "rim_temp": "",
         "FL": "",
@@ -127,21 +127,21 @@
         "expected_track_t": "",
         "bleed": ""
       },
-      "tyre_set": "#24-01",
+      "tyre_set": "#07-03",
       "oven_time": "",
       "oven_dt": ""
     },
     {
       "excel_row": 3,
       "event_date": "2026-12-11",
-      "event_time": "",
-      "event_dt": "",
+      "event_time": "12:35:00",
+      "event_dt": "2026-12-11T12:35:00",
       "cells": {
         "stint_session": "FT1-",
         "date": "2026-12-11",
-        "start": "",
+        "start": "12:35:00",
         "end": "",
-        "tyre_set": "#24-02",
+        "tyre_set": "12h-T-01",
         "mounted": "",
         "rim_temp": "",
         "FL": "",
@@ -151,7 +151,7 @@
         "expected_track_t": "",
         "bleed": ""
       },
-      "tyre_set": "#24-02",
+      "tyre_set": "12h-T-01",
       "oven_time": "",
       "oven_dt": ""
     },
@@ -165,7 +165,7 @@
         "date": "2026-12-11",
         "start": "",
         "end": "",
-        "tyre_set": "00:00:00",
+        "tyre_set": "12h-T-02",
         "mounted": "",
         "rim_temp": "",
         "FL": "",
@@ -175,7 +175,7 @@
         "expected_track_t": "",
         "bleed": ""
       },
-      "tyre_set": "00:00:00",
+      "tyre_set": "12h-T-02",
       "oven_time": "",
       "oven_dt": ""
     },

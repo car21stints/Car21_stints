@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T02:32:52.046856+00:00",
+  "updated_at": "2026-12-10T02:33:36.998536+00:00",
   "source_file": "C:\\_lavoro\\2026\\Altro\\12h Sepang\\261213_12h_Sepang_v2.xlsm",
   "sheet_name": "Tyres web",
   "config": {
@@ -67,7 +67,7 @@
       "event_time": "12:15:00",
       "event_dt": "2026-12-11T12:15:00",
       "cells": {
-        "stint": "FT1-1,2",
+        "stint": "FT1-1",
         "driver": "2026-12-11 00:00:00",
         "start": "12:15:00",
         "end": "",
@@ -80,7 +80,7 @@
       "event_time": "12:35:00",
       "event_dt": "2026-12-11T12:35:00",
       "cells": {
-        "stint": "FT1-",
+        "stint": "FT1-2,3,4",
         "driver": "2026-12-11 00:00:00",
         "start": "12:35:00",
         "end": "",

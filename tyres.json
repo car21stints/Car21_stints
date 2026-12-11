@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:20:20.429894+00:00",
+  "updated_at": "2026-12-11T07:21:03.134098+00:00",
   "source_file": "C:\\_lavoro\\2026\\Altro\\12h Sepang\\261213_12h_Sepang_v2.xlsm",
   "sheet_name": "Tyres web",
   "config": {
@@ -287,12 +287,12 @@
         "end": "",
         "tyre_set": "12h-T-04",
         "mounted": "",
-        "rim_temp": "29",
-        "FL": "1.16",
+        "rim_temp": "35",
+        "FL": "1.02",
         "FR": "1.06",
-        "RL": "1.09",
-        "RR": "1.02",
-        "expected_track_t": "35",
+        "RL": "0.90",
+        "RR": "0.99",
+        "expected_track_t": "30",
         "bleed": ""
       },
       "tyre_set": "12h-T-04",

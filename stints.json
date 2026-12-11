@@ -1,150 +1,150 @@
 {
-  "updated_at": "2026-12-11T03:51:13.333357+00:00",
+  "updated_at": "2026-12-11T03:51:53.226067+00:00",
   "source_file": "C:\\_lavoro\\2026\\Altro\\12h Sepang\\261213_12h_Sepang_v2.xlsm",
   "sheet_name": "Tyres web",
   "stints": [
     {
       "stint": 1,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "12:15:00",
       "end": "",
       "ready": "",
-      "event_date": "",
-      "event_dt": ""
+      "event_date": "2026-12-10",
+      "event_dt": "2026-12-10T12:15:00"
     },
     {
       "stint": 2,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "12:35:00",
       "end": "",
       "ready": "",
-      "event_date": "",
-      "event_dt": ""
+      "event_date": "2026-12-10",
+      "event_dt": "2026-12-10T12:35:00"
     },
     {
       "stint": 3,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "",
       "end": "",
       "ready": "",
-      "event_date": "",
+      "event_date": "2026-12-10",
       "event_dt": ""
     },
     {
       "stint": 4,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "",
       "end": "",
       "ready": "",
-      "event_date": "",
+      "event_date": "2026-12-10",
       "event_dt": ""
     },
     {
       "stint": 5,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "15:50:00",
       "end": "",
       "ready": "",
-      "event_date": "",
-      "event_dt": ""
+      "event_date": "2026-12-10",
+      "event_dt": "2026-12-10T15:50:00"
     },
     {
       "stint": 6,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "16:10:00",
       "end": "",
       "ready": "",
-      "event_date": "",
-      "event_dt": ""
+      "event_date": "2026-12-10",
+      "event_dt": "2026-12-10T16:10:00"
     },
     {
       "stint": 7,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "16:50:00",
       "end": "",
       "ready": "",
-      "event_date": "",
-      "event_dt": ""
+      "event_date": "2026-12-10",
+      "event_dt": "2026-12-10T16:50:00"
     },
     {
       "stint": 8,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "",
       "end": "",
       "ready": "",
-      "event_date": "",
+      "event_date": "2026-12-10",
       "event_dt": ""
     },
     {
       "stint": 9,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "19:25:00",
       "end": "",
       "ready": "",
-      "event_date": "",
-      "event_dt": ""
+      "event_date": "2026-12-10",
+      "event_dt": "2026-12-10T19:25:00"
     },
     {
       "stint": 10,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "20:05:00",
       "end": "",
       "ready": "",
-      "event_date": "",
-      "event_dt": ""
+      "event_date": "2026-12-10",
+      "event_dt": "2026-12-10T20:05:00"
     },
     {
       "stint": 11,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "",
       "end": "",
       "ready": "",
-      "event_date": "",
+      "event_date": "2026-12-10",
       "event_dt": ""
     },
     {
       "stint": 12,
-      "driver": "#VALUE!",
+      "driver": "2026-12-10 00:00:00",
       "start": "",
       "end": "",
       "ready": "",
-      "event_date": "",
+      "event_date": "2026-12-10",
       "event_dt": ""
     },
     {
       "stint": 13,
-      "driver": "#VALUE!",
+      "driver": "2026-12-11 00:00:00",
       "start": "#VALUE!",
       "end": "",
       "ready": "",
-      "event_date": "",
+      "event_date": "2026-12-11",
       "event_dt": ""
     },
     {
       "stint": 14,
-      "driver": "#VALUE!",
+      "driver": "2026-12-11 00:00:00",
       "start": "09:50:00",
       "end": "",
       "ready": "",
-      "event_date": "",
-      "event_dt": ""
+      "event_date": "2026-12-11",
+      "event_dt": "2026-12-11T09:50:00"
     },
     {
       "stint": 15,
-      "driver": "#VALUE!",
+      "driver": "2026-12-11 00:00:00",
       "start": "10:10:00",
       "end": "",
       "ready": "",
-      "event_date": "",
-      "event_dt": ""
+      "event_date": "2026-12-11",
+      "event_dt": "2026-12-11T10:10:00"
     },
     {
       "stint": 16,
-      "driver": "#VALUE!",
+      "driver": "2026-12-11 00:00:00",
       "start": "",
       "end": "",
       "ready": "",
-      "event_date": "",
+      "event_date": "2026-12-11",
       "event_dt": ""
     }
   ]
